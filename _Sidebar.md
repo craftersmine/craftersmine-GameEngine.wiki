@@ -1,0 +1,9 @@
+* Getting started
+* Creating main game window
+* Creating scene of game
+* Creating and using game content packages
+* Creating first game object
+* Using event methods
+* Using Keyboard input
+* Using XInput gamepad input
+* Using sounds in your game
