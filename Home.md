@@ -1,0 +1,13 @@
+# Welcome to the craftersmine GameEngine wiki!
+
+There you can learn how to use GameEngine to develop your simple games!
+
+* Getting started
+* Creating main game window
+* Creating scene of game
+* Creating and using game content packages
+* Creating first game object
+* Using event methods
+* Using Keyboard input
+* Using XInput gamepad input
+* Using sounds in your game
