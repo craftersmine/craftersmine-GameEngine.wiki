@@ -5,7 +5,7 @@
 Application.EnableVisualStyles();
 Application.SetCompatibleTextRenderingDefault(false);
 ```
-with this content
+with this line
 ```csharp
 GameApplication.Run(new MainWindow());
 ```
