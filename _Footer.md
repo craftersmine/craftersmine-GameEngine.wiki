@@ -1,1 +1,1 @@
-craftersmine &copy; 2018
+craftersmine GameEngine. Made with ❤ by craftersmine &copy; 2018
