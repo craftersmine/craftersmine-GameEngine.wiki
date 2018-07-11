@@ -15,4 +15,4 @@ There you can learn how to use GameEngine to develop your simple games!
 
 ## Important note
 That project _created currently moslty by me_. Most of code written by me if you want to help, you're welcome.
-And this project currently stable but no software without errors, if you find bug or something else, please create an issue [here](https://github.com/craftersmine/packager/issues)
+And this project currently stable but no software without errors, if you find bug or something else, please create an issue [here](https://github.com/craftersmine/craftersmine-GameEngine/issues)
