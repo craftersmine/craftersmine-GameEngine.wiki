@@ -6,6 +6,7 @@
 * Create new Windows Forms Project in Visual Studio
 * Add references of engine libraries to your project
 * Remove auto-created form from your project and enter to "Program.cs" file
+* Remove `Application.Run(new Form1())` line
 * Add main `using` directives
 ```csharp
 using craftersmine.GameEngine.System;
