@@ -4,8 +4,19 @@
 * Extract engine libraries in some folder which you can find them later
 ### Creating new Windows Forms Project and referencing engine libraries
 * Create new Windows Forms Project in Visual Studio
+
+![Creating Project](https://github.com/craftersmine/craftersmine-GameEngine/raw/master/wikiimages/CreateProject.png)
 * Add references of engine libraries to your project
-* Remove auto-created form from your project and enter to "Program.cs" file
+
+![Adding references](https://github.com/craftersmine/craftersmine-GameEngine/raw/master/wikiimages/AddReferences.png)
+
+Click on "Browse" button -> Go to engine libraries directory -> Select all libraries -> Press OK -> And again press OK
+
+![Selecting references](https://github.com/craftersmine/craftersmine-GameEngine/raw/master/wikiimages/SelectReferences.png)
+* Remove auto-created form from your project
+
+![Removing form](https://github.com/craftersmine/craftersmine-GameEngine/raw/master/wikiimages/RemoveForm.png)
+* Enter to "Program.cs" file
 * Remove `Application.Run(new Form1())` line
 * Add main `using` directives
 ```csharp
