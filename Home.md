@@ -4,7 +4,7 @@ There you can learn how to use GameEngine to develop your simple games!
 
 * [Getting started](https://github.com/craftersmine/craftersmine-GameEngine/wiki/Getting-started)
 * [Creating main game window](https://github.com/craftersmine/craftersmine-GameEngine/wiki/Creating-Main-Game-window)
-* Making game launchable
+* Making game able to launch
 * Creating scene of game
 * Creating and using game content packages
 * Creating first game object
