@@ -1,6 +1,6 @@
 * [Getting started](https://github.com/craftersmine/craftersmine-GameEngine/wiki/Getting-started)
 * Basics
-  * Creating main game window
+  * [Creating main game window](https://github.com/craftersmine/craftersmine-GameEngine/wiki/Creating-Main-Game-window)
   * Creating scene of game
   * Creating and using game content packages
   * Creating first game object
