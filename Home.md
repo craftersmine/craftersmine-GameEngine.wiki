@@ -1,5 +1,7 @@
 # Welcome to the craftersmine GameEngine wiki!
 
+![Logo](https://github.com/craftersmine/craftersmine-GameEngine/raw/master/logo.png)
+
 There you can learn how to use GameEngine to develop your simple games!
 
 * [Getting started](https://github.com/craftersmine/craftersmine-GameEngine/wiki/Getting-started)
