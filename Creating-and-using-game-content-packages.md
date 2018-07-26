@@ -18,6 +18,7 @@ frameWidth=32
 * `frameCount` property is says to engine how much frames of animation contains animation texture (in this case is 6 frames of animation)
 * `frameTickTrigger` property says to engine how long is frame shows to player (in this case is the frame switches to next every 10th tick)
 * `frameWidth` property says to engine which width of frame in texture (in this case is the frame width is 32px, and total image size is 192x32px or 32x32px per frame)
+
 then create texture with same name as animation metadata file, e.g. `animation.png` for texture and `animation.amd` for animation metadata. Content packager automaticaly detect animation metadata and split it.
 
 ### Creating strings list
