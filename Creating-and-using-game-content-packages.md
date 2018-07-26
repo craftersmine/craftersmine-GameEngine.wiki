@@ -7,6 +7,7 @@ You will see this window:
 
 [Content Packager Window](https://github.com/craftersmine/craftersmine-GameEngine/raw/master/wikiimages/ContentPackager.png)
 * Press on "Plus" button to add file into package
+* After adding needed files press "Create package" and select package path
 
 ### Creating animation
 To create animation create a simple text file with this extention `.amd` and content:
