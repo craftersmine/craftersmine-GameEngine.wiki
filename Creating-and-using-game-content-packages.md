@@ -37,6 +37,6 @@ ContentStorage package = new ContentStorage("contentpack"); // It will load pack
 * To load strings: Call `package.LoadStrings("texturename")`. It will return `String` array of lines from file that you can use anywhere you want
 
 ### Applying content
-* To apply texture use `ApplyTexture(Texture texture)` or `AddTexture(string textureName, Texture texture)` and then `ApplyAddedTexture(string textureName)` for GameObject or use SetBackgroundTexture(Texture texture) for Scene
+* To apply texture use `ApplyTexture(Texture texture)` or `AddTexture(string textureName, Texture texture)` and then `ApplyAddedTexture(string textureName)` for GameObject or use `SetBackgroundTexture(Texture texture)` for Scene
 * To apply animation use `ApplyAnimation(Animation animation)` or `AddAnimation(string animationName, Animation animation)` and then `ApplyAddedAnimation(string animationName)` for GameObject
 * To apply audio create `AudioChannel` instance and use `AddAudioChannel(AudioChannel audioChannel)` and then `PlayAudioChannel(string audioChannelName)`
